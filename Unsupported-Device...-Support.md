@@ -2,6 +2,6 @@ Years ago, I bought a nice color laser printer -- a Xerox Phaser 6510. (Don't ge
 
 If this were Windows, I might choose a driver that was at least in the neighborhood and get away with it. Unfortunately, that hasn't been my experience in Linux. BUT... there may be a way to get it working: PPDs.  Postscript Printer Definitions are almost universal, so if you can find a PPD or "Generic" driver for MacOS, another Linux distro, or maybe even Windows, you can usually extract the .ppd file and specify it's location when installing.
 
-In researching this, several people noted needing to edit the PPD to correct certain paths related to cups, but they appeared to be using ChromeOS. I haven't had this issue under Manjaro or Ubuntu. Your results may vary.
+In researching this, several people noted needing to edit the PPD to correct certain paths related to CUPS, but they appeared to be using ChromeOS, which is just different enough from the rest of the world's Linux because...Google. I haven't had this issue under Manjaro, CentOS or Ubuntu. Your results may vary.
 
-Unfortunately, there is no such way to do the same things for scanners, which I have also had trouble with under Linux. If you're looking for a Linux-friendly scanner though, Brother has a few. The DSmobile DS-640 works reliably when you install the brscan5 using any of the usual default scanning apps.
+Unfortunately, there is no such way to do the same things for scanners, which I have also had trouble with under Linux. If you're looking for a Linux-friendly scanner though, Brother has a few. The DSmobile DS-640 works reliably when you install the brscan5 package, and use any of the usual default scanning apps.
