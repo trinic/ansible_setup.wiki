@@ -1,0 +1,5 @@
+# Welcome to the ansible_setup wiki!
+
+Ostensibly, this wiki should only give you information regarding the ansible_setup project, but I didn't feel like setting up a separate knowledgebase for all my random notes somewhere else, so buckle up. Of course, ansible stuff will be included here too, but so will a lot of other wisdom nuggets.
+
+Linux has become a fascination for me -- the kind of pastime where you look up and realize hours have passed without food, drink, or bathroom breaks. I enjoy solving weird problems, and BOY does Linux present a lot of them.  Some of them I can figure out, some not so much -- but every attempt to solve one of its mysteries is a learning experience, and I like that. So I will attempt to document my findings here, in as organized a fashion as github will allow.
